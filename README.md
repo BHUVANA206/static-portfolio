@@ -24,9 +24,7 @@ It showcases personal information, skills, projects, and contact details. The we
 
 
 ## How to Run Locally
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/BHUVANA206/VELSYNC_CCD_01.git
+https://sportfol.netlify.app/
 Open the project folder
 Double-click index.html to open it in your web browser
 Deployment
